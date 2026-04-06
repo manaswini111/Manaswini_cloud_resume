@@ -48,3 +48,7 @@ powered by a fully serverless AWS backend.
 
 \- CI/CD means every git push auto-deploys to live site
 
+\## Architecture
+
+!\[Architecture Diagram](architecture.png)
+
